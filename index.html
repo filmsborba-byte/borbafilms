@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borba Films</title>
+<meta name="claude:search" content="Site de portfólio de uma produtora de vídeo em Florianópolis, com vídeos de concessionária, imóveis, construtora e evento, com showreel e reels verticais tocando na página. Mostra clientes como imobiliária e construtora, a história do filmmaker, duas formas de contratar (gestão mensal de Instagram ou gravação avulsa) com preços, equipamentos, trabalhos e contato pelo Instagram. Visual escuro e dourado, de produtora de cinema.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e0e10;--bg2:#16161a;--bg3:#1e1e23;--ink:#f4f1ea;--soft:#aaa59c;--line:#2c2b30;--au:#d6ac5c;--au2:#f1d08a;--au3:#9c7a36}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,6.2vw,76px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.2vw,50px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+p{margin:0}a{color:inherit}
+.gold{background:linear-gradient(100deg,var(--au3),var(--au2) 45%,var(--au) 70%,var(--au3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lab{display:inline-block;color:var(--au);font-weight:600;font-size:15px;margin-bottom:14px}
+nav{position:sticky;top:0;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);background:rgba(14,14,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .lg{display:flex;align-items:center;gap:12px;text-decoration:none}
+nav .lg img{width:38px;height:auto;border-radius:6px}
+nav .lg b{font-family:Montserrat,sans-serif;font-weight:800;font-size:18px;letter-spacing:.06em}
+nav .lk{display:flex;gap:24px;font-weight:500;font-size:15px;align-items:center}
+nav .lk a{text-decoration:none;color:#d6d1c8}
+nav .lk a:hover{color:var(--au)}
+@media(max-width:760px){nav .lk a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;font:600 16px Inter,sans-serif;border:0;cursor:pointer}
+.btn.g{background:linear-gradient(135deg,var(--au2),var(--au) 55%,var(--au3));color:#14110a}
+.btn.o{border:1.5px solid #5a554d;color:var(--ink);background:transparent}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--au2);outline-offset:3px}
+/* hero */
+.hero{position:relative;overflow:hidden;padding-top:clamp(36px,5vw,72px)}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:70vw;height:70vw;background:radial-gradient(closest-side,rgba(214,172,92,.20),transparent);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .em{width:84px;margin-bottom:22px;filter:drop-shadow(0 10px 24px rgba(214,172,92,.25))}
+.hero p.lead{font-size:clamp(18px,1.8vw,21px);color:#d6d1c8;max-width:33em;margin:24px 0 32px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;color:var(--soft);font-size:15px}
+.hero .meta b{display:block;color:var(--ink);font-family:Montserrat,sans-serif;font-size:22px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.phone{position:relative;aspect-ratio:9/19.2;width:min(100%,340px);margin:0 auto;background:#050506;border-radius:46px;padding:10px;box-shadow:0 0 0 1.5px #3b3830,0 0 0 4px #111,0 50px 80px -30px rgba(214,172,92,.35)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;translate:-50% 0;width:86px;height:24px;border-radius:20px;background:#050506;z-index:2}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:37px;display:block;background:#1a1a1a}
+.snd{position:absolute;right:22px;bottom:30px;z-index:3;width:48px;height:48px;border-radius:50%;border:0;background:rgba(241,208,138,.95);color:#14110a;cursor:pointer;display:grid;place-items:center}
+.snd svg{width:22px;height:22px}
+/* clients */
+.cli{background:var(--bg2);border-block:1px solid var(--line);padding:28px max(5vw,16px)}
+.cli .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:18px 56px}
+.cli small{color:var(--soft);font-size:14px}
+.cli div.c{display:flex;flex-direction:column}
+.cli div.c b{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(20px,2.4vw,26px);letter-spacing:.04em}
+.cli div.c span{color:var(--soft);font-size:14px}
+.cli em{font-style:normal;color:var(--au);font-size:13px;font-weight:600}
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ab p{color:#d6d1c8;font-size:18px;margin-top:18px}
+.tl{display:grid;gap:0;border-left:2px solid var(--au3);padding-left:28px}
+.tl div{position:relative;padding:0 0 28px}
+.tl div::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--au);box-shadow:0 0 0 5px var(--bg)}
+.tl b{font-family:Montserrat,sans-serif;font-size:28px;font-weight:800;display:block;line-height:1.1}
+.tl span{color:var(--soft)}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+/* options */
+.op{background:var(--bg2)}
+.op .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:end;margin-bottom:40px}
+.op .head p{color:var(--soft);font-size:18px}
+@media(max-width:860px){.op .head{grid-template-columns:minmax(0,1fr)}}
+.tabs{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px;margin-bottom:28px;flex-wrap:wrap}
+.tabs button{min-height:46px;padding:0 22px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:600 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:linear-gradient(135deg,var(--au2),var(--au));color:#14110a}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.plan{background:var(--bg3);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column}
+.plan.top{border-color:var(--au);background:linear-gradient(180deg,#26221a,var(--bg3) 60%)}
+.plan .tg{align-self:flex-start;background:var(--au);color:#14110a;font-weight:700;font-size:13px;border-radius:999px;padding:3px 12px;margin-bottom:12px}
+.plan h3{font-size:22px}
+.plan .pr{font-family:Montserrat,sans-serif;font-weight:800;font-size:34px;margin:14px 0 4px}
+.plan .pr small{font-size:15px;color:var(--soft);font-weight:600}
+.plan .sb{color:var(--soft);font-size:15px}
+.plan ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;font-size:15px}
+.plan li{padding-left:28px;position:relative;color:#dcd7ce}
+.plan li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:8px;border-left:2px solid var(--au);border-bottom:2px solid var(--au);rotate:-45deg}
+.av{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.av div{background:var(--bg3);border:1px solid var(--line);border-radius:22px;padding:24px}
+.av b{display:block;font-family:Montserrat,sans-serif;font-size:28px;font-weight:800;margin:10px 0 6px}
+.av span{color:var(--soft);font-size:15px}
+.fine{color:var(--soft);font-size:14px;margin-top:22px}
+/* gear */
+.gear{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:0;border-top:1px solid var(--line);margin-top:36px}
+.gear div{display:flex;gap:18px;align-items:flex-start;padding:24px 18px 24px 0;border-bottom:1px solid var(--line)}
+.gear svg{flex:none;width:40px;height:40px;color:var(--au)}
+.gear p{color:var(--soft);font-size:15px;margin-top:4px}
+/* work */
+.wk .head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:end;margin-bottom:40px}
+.wk .head p{color:var(--soft);font-size:18px}
+@media(max-width:860px){.wk .head{grid-template-columns:minmax(0,1fr)}}
+.reel{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);gap:clamp(16px,2.4vw,30px);overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;scrollbar-width:thin}
+.reel figure{margin:0;scroll-snap-align:start}
+.reel .phone{width:100%;max-width:290px;border-radius:38px;padding:8px}
+.reel .phone video{border-radius:31px}
+.reel .phone::before{top:16px;width:68px;height:20px}
+.reel figcaption{margin-top:18px;max-width:290px}
+.reel figcaption b{display:block;font-family:Montserrat,sans-serif;font-size:18px}
+.reel figcaption span{color:var(--soft);font-size:15px}
+.reel figcaption em{font-style:normal;color:var(--au);font-weight:600;font-size:14px}
+.play{position:absolute;inset:8px;border-radius:31px;border:0;background:rgba(0,0,0,.22);cursor:pointer;display:grid;place-items:center;z-index:3}
+.play span{width:66px;height:66px;border-radius:50%;background:linear-gradient(135deg,var(--au2),var(--au));display:grid;place-items:center}
+.play svg{width:24px;height:24px;margin-left:4px;color:#14110a}
+.ctrl{display:flex;gap:10px;margin-top:18px}
+.ctrl button{width:48px;height:48px;border-radius:50%;border:1.5px solid #5a554d;background:transparent;color:var(--ink);cursor:pointer;font-size:20px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:40px 0 0;padding:0}
+.steps li{list-style:none;padding-right:20px}
+.steps li::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--au3),var(--au2));margin-bottom:20px}
+.steps small{display:block;color:var(--au);font-weight:600;font-size:14px;margin-bottom:6px}
+.steps p{color:var(--soft);font-size:15px;margin-top:8px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:24px}.steps li{padding:0 0 0 22px;position:relative}.steps li::before{position:absolute;left:0;top:4px;bottom:0;width:4px;height:auto;margin:0}}
+/* contact */
+.ct{background:radial-gradient(ellipse at 80% 0%,rgba(214,172,92,.22),transparent 60%),var(--bg2);border-top:1px solid var(--line)}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.ct p{color:#d6d1c8;font-size:19px;margin-top:18px;max-width:30em}
+.links{display:grid;gap:12px}
+.links a,.links div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;border-radius:20px;background:var(--bg3);border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:18px;min-height:66px}
+.links a:hover{border-color:var(--au)}
+.links small{color:var(--soft);font-weight:500;font-size:15px;text-align:right}
+@media(max-width:860px){.ct .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;padding:24px max(5vw,16px);color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer img{width:30px;vertical-align:middle;margin-right:10px;border-radius:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="lg" href="#topo"><img src="emblem.jpg" alt=""><b>BORBA FILMS</b></a>
+  <div class="lk"><a href="#sobre">Sobre</a><a href="#opcoes">Como contratar</a><a href="#trabalhos">Trabalhos</a><a class="btn g" href="#contato">Orçamento</a></div>
+</nav>
+
+<header class="band hero" id="topo">
+  <div class="wrap">
+    <div>
+      <img class="em" src="emblem.jpg" alt="Logo Borba Films">
+      <span class="lab">Production company · Florianópolis</span>
+      <h1>Filmes que fazem o cliente <span class="gold">parar, assistir e chamar.</span></h1>
+      <p class="lead">Vídeos para imóveis, construtoras, carros, eventos e marcas, com drone e câmera profissional. Eu gravo, edito e, se você quiser, cuido do seu Instagram inteiro.</p>
+      <div class="row"><a class="btn g" href="#contato">Pedir orçamento</a><a class="btn o" href="#opcoes">Ver opções e preços</a></div>
+      <div class="meta"><div><b>Desde os 11</b>no digital</div><div><b>2025</b>filmmaker</div><div><b>Grande Floripa</b>atendimento</div></div>
+    </div>
+    <div class="phone">
+      <video id="sr" src="showreel.mp4" poster="showreel.jpg" autoplay muted loop playsinline preload="auto"></video>
+      <button class="snd" id="snd" aria-label="Ativar som"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="w1" d="M17 9l4 6M21 9l-4 6"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<section class="cli" aria-label="Clientes">
+  <div class="wrap">
+    <small>Quem já confiou na Borba Films</small>
+    <div class="c"><em>Cliente atual</em><b>GAC SUPERAUTO</b><span>Concessionária</span></div>
+    <div class="c"><b>SANTA ILHA</b><span>Imóveis, vídeos com corretores</span></div>
+    <div class="c"><b>PRIME BEACH</b><span>Imobiliária</span></div>
+    <div class="c"><b>GMR</b><span>Construtora</span></div>
+  </div>
+</section>
+
+<section class="band" id="sobre">
+  <div class="wrap ab">
+    <div>
+      <span class="lab">Sobre</span>
+      <h2>Cresci editando vídeo. Hoje eu filmo marcas.</h2>
+      <p>Comecei no digital aos 11 anos, editando vídeos e criando conteúdo. Em 2025 fundei a Borba Films e passei a filmar para empresas: imobiliárias, construtora, concessionária de carros e eventos. Você fala com quem grava, edita e publica, do roteiro ao resultado.</p>
+    </div>
+    <div class="tl">
+      <div><b>11 anos</b><span>Primeiras edições e criação de conteúdo</span></div>
+      <div><b>2025</b><span>Nasce a Borba Films, com drone e câmera profissional</span></div>
+      <div><b>Santa Ilha</b><span>Vídeos de imóveis com vários corretores</span></div>
+      <div><b>GAC SuperAuto</b><span>Vídeos para a concessionária, cliente atual</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band op" id="opcoes">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="lab">Como contratar</span><h2>Do jeito que o seu negócio precisa.</h2></div>
+      <p>Você pode me contratar para cuidar do seu Instagram todo mês ou só para gravar. Valores para Florianópolis, São José, Campeche e Biguaçu.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t-m" aria-selected="true" aria-controls="p-m">Cuidar do meu Instagram</button>
+      <button role="tab" id="t-a" aria-selected="false" aria-controls="p-a">Só gravação</button>
+    </div>
+    <div id="p-m" role="tabpanel" aria-labelledby="t-m"><div class="plans" id="plans"></div></div>
+    <div id="p-a" role="tabpanel" aria-labelledby="t-a" hidden><div class="av" id="av"></div></div>
+    <p class="fine">Verba de anúncios é paga pelo cliente direto ao Instagram. Gravações fora da Grande Florianópolis têm deslocamento à parte.</p>
+  </div>
+</section>
+
+<section class="band" id="equipamentos">
+  <div class="wrap">
+    <span class="lab">Equipamentos</span>
+    <h2>Equipamento de cinema, no tamanho do seu negócio.</h2>
+    <div class="gear" id="gear"></div>
+  </div>
+</section>
+
+<section class="band wk" id="trabalhos" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="lab">Trabalhos</span><h2>Vídeos que já estão no ar.</h2></div>
+      <p>Carros, casas e lançamentos apresentados do jeito que fazem o cliente parar de rolar a tela. Toque em um vídeo para assistir com som.</p>
+    </div>
+    <div class="reel" id="reel" tabindex="0"></div>
+    <div class="ctrl"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Próximo">→</button></div>
+  </div>
+</section>
+
+<section class="band" id="como">
+  <div class="wrap">
+    <span class="lab">Como funciona</span>
+    <h2>Um mês com a Borba Films.</h2>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="band ct" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Vamos filmar o seu negócio?</h2>
+      <p>Me manda uma mensagem contando o que você precisa. Eu respondo com uma ideia de vídeo e o orçamento.</p>
+    </div>
+    <div class="links" id="links"></div>
+  </div>
+</section>
+<footer><span><img src="emblem.jpg" alt="">Borba Films · Production company · Est. 2025</span><span>Florianópolis · São José · Campeche · Biguaçu</span></footer>
+
+<script>
+{
+// Contato: preencha o WhatsApp quando quiser mostrar
+const CONTATO = { whatsapp: "(48) 98835-9684", instagram: "borba.films" };
+// Mude para false para esconder os preços da página
+const MOSTRAR_PRECOS = true;
+
+const brl = v => v.toLocaleString("pt-BR", {style: "currency", currency: "BRL", maximumFractionDigits: 0});
+const plans = [
+  ["Essencial", 1520, "Para começar a aparecer com constância.", ["1 gravação por mês", "4 reels editados", "4 posts ou artes", "Legendas e agendamento"]],
+  ["Profissional", 3490, "Para quem quer gerar contatos todo mês.", ["2 gravações por mês", "8 reels editados", "4 carrosséis", "1 vídeo com IA", "Gestão de anúncios para leads"], 1],
+  ["Premium", 5400, "Presença forte, com drone e relatório.", ["4 gravações por mês, com drone", "12 reels editados", "6 carrosséis", "2 vídeos com IA", "Anúncios e relatório mensal"]]
+];
+document.getElementById("plans").innerHTML = plans.map(([n, p, s, it, top]) => `<article class="plan${top ? " top" : ""}">${top ? '<span class="tg">Mais escolhido</span>' : ""}<h3>${n}</h3>${MOSTRAR_PRECOS ? `<div class="pr">${brl(p)}<small> /mês</small></div>` : ""}<p class="sb">${s}</p><ul>${it.map(i => `<li>${i}</li>`).join("")}</ul></article>`).join("");
+const av = [
+  ["Reel avulso", 390, "Até 1h30 de gravação e 1 reel de até 60s"],
+  ["Meia diária", 1050, "Até 4h de gravação e 3 reels editados"],
+  ["Diária", 2090, "Até 8h de gravação e 6 reels editados"],
+  ["Ensaio de fotos", 490, "Até 2h, 30 fotos tratadas"],
+  ["Adicional drone", 240, "Tomadas aéreas na mesma gravação"]
+];
+document.getElementById("av").innerHTML = av.map(([n, p, d]) => `<div><h3>${n}</h3>${MOSTRAR_PRECOS ? `<b>${brl(p)}</b>` : ""}<span>${d}</span></div>`).join("");
+const tabs = [...document.querySelectorAll("[role=tab]")];
+tabs.forEach(t => t.addEventListener("click", () => {
+  tabs.forEach(o => { const on = o === t; o.setAttribute("aria-selected", on); document.getElementById(o.getAttribute("aria-controls")).hidden = !on; });
+}));
+
+const ic = {
+  cam: '<rect x="2" y="7" width="20" height="13" rx="2.5"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="4"/>',
+  lens: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 3v4M21 12h-4M12 21v-4M3 12h4"/>',
+  mic: '<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v4M8 22h8"/>',
+  drone: '<path d="M12 10v4M9 12h6"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"/>',
+  tri: '<path d="M12 6v5M12 11l-7 11M12 11l7 11M12 11v11"/><rect x="8" y="2" width="8" height="4" rx="1"/>',
+  phone: '<rect x="6" y="2" width="12" height="20" rx="3"/><circle cx="10" cy="6" r="1"/><circle cx="14" cy="6" r="1"/>',
+  mac: '<rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>'
+};
+const gear = [
+  ["cam", "Sony ZV-E10", "Câmera mirrorless para vídeo e foto, com lentes trocáveis"],
+  ["lens", "Tamron 17-50mm f/4", "Lente versátil para pessoas, carros e ambientes"],
+  ["lens", "Tamron 11-20mm f/2.8", "Grande angular para imóveis e espaços internos"],
+  ["mic", "Hollyland Lark", "Microfone de lapela sem fio, áudio limpo nas falas"],
+  ["drone", "Drone", "Tomadas aéreas de imóveis, obras e fachadas"],
+  ["tri", "Tripé e estabilização", "Imagem firme em qualquer cena"],
+  ["phone", "iPhone 16 Pro Max", "Vídeo 4K e conteúdo rápido para stories"],
+  ["mac", "MacBook Pro M5", "Edição, cor e entrega no mesmo dia"]
+];
+document.getElementById("gear").innerHTML = gear.map(([k, t, d]) => `<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg><span><h3>${t}</h3><p>${d}</p></span></div>`).join("");
+
+const vids = [
+  ["gac", "GAC SuperAuto", "Showroom, detalhes dos carros e preço na tela.", "Concessionária · 41 s"],
+  ["santailha", "Santa Ilha", "Tour pela casa com a corretora e drone no final.", "Imóveis · 77 s"],
+  ["prime", "Prime Beach Imobiliária", "O Campeche apresentado do alto, com drone e corretor.", "Imóveis · 35 s"],
+  ["gmr", "GMR Construtora", "Residencial Mont Blanc, com drone e apresentação.", "Construtora · 19 s"],
+  ["evento", "Evento na praia", "Cobertura com drone e câmera na mão.", "Evento · 82 s"],
+];
+const playIc = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l15 8-15 8z"/></svg>';
+const reel = document.getElementById("reel");
+reel.innerHTML = vids.map(([f, t, d, m]) => `<figure><div class="phone"><video src="${f}.mp4" poster="${f}.jpg" playsinline preload="none"></video><button class="play" aria-label="Assistir: ${t}"><span>${playIc}</span></button></div><figcaption><em>${m}</em><b>${t}</b><span>${d}</span></figcaption></figure>`).join("");
+const all = [...reel.querySelectorAll("video")];
+const sr = document.getElementById("sr"), snd = document.getElementById("snd");
+const setSnd = () => {
+  snd.setAttribute("aria-label", sr.muted ? "Ativar som" : "Desativar som");
+  document.getElementById("w1").setAttribute("d", sr.muted ? "M17 9l4 6M21 9l-4 6" : "M16 9a4 4 0 010 6M19 6a8 8 0 010 12");
+};
+reel.querySelectorAll(".play").forEach((b, i) => {
+  const v = all[i];
+  b.addEventListener("click", () => {
+    all.forEach(o => { if (o !== v) o.pause(); });
+    sr.muted = true; setSnd();
+    v.muted = false; v.controls = true; b.hidden = true;
+    v.play().catch(() => {});
+  });
+  v.addEventListener("ended", () => { v.controls = false; b.hidden = false; v.load(); });
+});
+snd.addEventListener("click", () => {
+  sr.muted = !sr.muted;
+  if (!sr.muted) { all.forEach(o => o.pause()); sr.currentTime = 0; sr.play().catch(() => {}); }
+  setSnd();
+});
+const step = d => { const f = reel.querySelector("figure"); reel.scrollBy({left: d * (f.offsetWidth + 24), behavior: "smooth"}); };
+document.getElementById("prev").onclick = () => step(-1);
+document.getElementById("next").onclick = () => step(1);
+reel.addEventListener("keydown", e => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+
+const steps = [
+  ["Semana 1", "Planejamento", "Ideias de vídeo, roteiro e calendário aprovados por você."],
+  ["Semana 1 e 2", "Gravação", "Captação no local com câmera, drone e microfone."],
+  ["Semana 2", "Edição", "Reels, artes e vídeos com IA prontos para aprovar."],
+  ["Todo o mês", "Publicação e anúncios", "Posts no melhor horário e campanhas gerando contatos."],
+  ["Fim do mês", "Relatório", "Alcance, seguidores e contatos, e o que melhorar."]
+];
+document.getElementById("steps").innerHTML = steps.map(([w, t, d]) => `<li><small>${w}</small><h3>${t}</h3><p>${d}</p></li>`).join("");
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wa = CONTATO.whatsapp.replace(/\D/g, ""), ig = CONTATO.instagram.replace(/^@/, "");
+const rows = [];
+const msg = encodeURIComponent("Olá! Vi o portfólio da Borba Films e quero um orçamento.");
+if (wa) rows.push(`<a href="https://wa.me/55${esc(wa)}?text=${msg}" target="_blank" rel="noopener">WhatsApp <small>${esc(CONTATO.whatsapp)}</small></a>`);
+rows.push(`<a href="https://instagram.com/${esc(ig)}" target="_blank" rel="noopener">Instagram <small>@${esc(ig)}</small></a>`);
+if (wa) document.querySelectorAll('a[href="#contato"]').forEach(x => { x.href = `https://wa.me/55${wa}?text=${msg}`; x.target = "_blank"; x.rel = "noopener"; });
+rows.push(`<div>Atendimento <small>Florianópolis, São José, Campeche e Biguaçu</small></div>`);
+document.getElementById("links").innerHTML = rows.join("");
+}
+</script>
+</body>
+</html>
